@@ -1,3 +1,1 @@
-Welcome to the aCmd wiki!
-
-* [[Customizing aCmd]]
+Welcome to the aCmd wiki
